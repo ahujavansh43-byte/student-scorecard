@@ -9,7 +9,7 @@ function App() {
     { id: 1, name: "Vansh", score: 99 },
     { id: 2, name: "Alex", score: 85 },
   ]);
-
+""
   const updateScore = (id, newScore) => {
     setStudents(
       students.map((s) => s.id === id ? { ...s, score: Number(newScore) } : s
